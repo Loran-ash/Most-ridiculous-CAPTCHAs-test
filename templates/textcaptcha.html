@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style> 
+    .text-captcha button,
+    .text-captcha input {
+    padding: 0.9rem 1.1rem;
+    }
+    
+    .middle {
+    display: block;
+    text-align: center;
+    margin: 0 auto;
+    }
+
+    .text-captcha .captcha {
+    display: block;
+    text-align: center;
+    margin: 0 auto;
+    }
+
+    .text-captcha .captcha-buttons {
+    display: flex;
+    justify-content: space-between;
+    }      
+    .text-captcha .pass {
+    color: green;
+    }
+    .text-captcha .fail {
+    color: red;
+    }
+    </style>
+
+</head>
+<body>
+    <h3 class="middle">Form Text CAPTCHA</h3>
+    <form class="text-captcha" action="#", method="post">
+        <img src = "{{ url_for('static', filename='Screenshot 2025-09-27 171139.png') }}" alt="I became insane with long intervals of horrible sanity">
+        <div class="middle">
+            <input id="Text" type="text" name="validate" placeholder="Enter Author" />
+            <button type="button" class="refresh">Refresh</button>
+        </div>
+        <div class="captcha-buttons">
+            <input type="submit" value="Submit" />
+        </div>
+    </form>
+
+    </body>
+    </html>
